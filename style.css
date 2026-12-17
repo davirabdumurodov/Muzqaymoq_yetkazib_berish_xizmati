@@ -1,0 +1,45 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-brand {
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+.carousel-item img {
+    height: 460px;
+    object-fit: cover;
+    filter: brightness(65%);
+}
+
+.card-ice {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-ice:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.card-ice img {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.btn-pink {
+    background-color: #e83e8c;
+    color: #fff;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+.btn-pink:hover {
+    background-color: #d63384;
+    color: #fff;
+}
